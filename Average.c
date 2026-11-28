@@ -5,6 +5,7 @@ int main() {
     float num, sum = 0.0, average;
 
     printf("Enter how many numbers you want to average: ");
+    printf("Hello, program");
     scanf("%d", &n);
 
     for (i = 1; i <= n; ++i) {

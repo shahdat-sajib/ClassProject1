@@ -15,7 +15,7 @@ int main() {
 
     // Divide total sum by count
     average = sum / n;
-    printf("Average = %.2f\n", average);
+    printf("The Average is %.2f \n", average);
 
     return 0;
 }

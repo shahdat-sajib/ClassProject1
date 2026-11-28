@@ -2,7 +2,7 @@
 
 int main() {
     int n, i;
-    float num, sum = 0.0, average;
+    float num, sum = 0.0, average, test, test2;
 
     printf("Enter how many numbers you want to average: ");
     scanf("%d", &n);

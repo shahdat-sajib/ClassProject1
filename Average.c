@@ -2,7 +2,10 @@
 
 int main() {
     int n, i;
-    float num, sum = 0.0, average, abcd;
+
+    //Merged conflict resolved.
+    float num, sum = 0.0, average,divided;
+    int change =2050; 
 
     printf("Enter how many numbers you want to average: ");
     scanf("%d", &n);

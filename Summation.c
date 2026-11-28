@@ -8,7 +8,7 @@ int main() {
 
     // Loop from 1 to n and add each number to sum
     for (int i = 1; i <= n; ++i) {
-        sum += i;
+        sum =sum+i;
     }
 
     printf("Sum = %d\n", sum);

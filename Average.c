@@ -2,6 +2,8 @@
 
 int main() {
     int n, i;
+
+    //Merged conflict resolved.
     float num, sum = 0.0, average,divided;
     int change =2050; 
 
